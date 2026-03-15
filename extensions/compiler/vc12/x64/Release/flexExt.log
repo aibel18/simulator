@@ -1,0 +1,39 @@
+﻿Build started 10/12/2015 13:10:34.
+     1>Project "C:\flex09\extensions\compiler\vc12\flexExt.vcxproj" on node 2 (Build target(s)).
+     1>CustomBuild:
+         Performing Custom Build Tools
+         flexExt.cu
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\x86_amd64\CL.exe /c /Zi /nologo /W4 /WX- /Ox /Oi /GL /D _HAS_EXCEPTIONS=0 /D WIN32 /D NDEBUG /D _WINDOWS /D _USRDLL /D FLEXEXT_EXPORTS /D _WINDLL /D _MBCS /Gm- /MT /GS- /Gy /fp:fast /Zc:wchar_t /Zc:forScope /Fo"x64\Release\\" /Fd"x64\Release\vc120.pdb" /Gd /TP /errorReport:prompt ..\..\..\core\aabbtree.cpp ..\..\..\core\core.cpp ..\..\..\core\maths.cpp ..\..\..\core\mesh.cpp ..\..\..\core\platform.cpp ..\..\..\core\sdf.cpp ..\..\..\core\voxelize.cpp ..\..\flexExtCloth.cpp ..\..\flexExtRigid.cpp ..\..\flexExtSoft.cpp
+         aabbtree.cpp
+         core.cpp
+         maths.cpp
+         mesh.cpp
+         platform.cpp
+         sdf.cpp
+         voxelize.cpp
+         flexExtCloth.cpp
+         flexExtRigid.cpp
+         flexExtSoft.cpp
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\x86_amd64\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\bin\x64\flexExtRelease_x64.dll" /INCREMENTAL:NO /NOLOGO /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.0\lib\x64" /LIBPATH:..\..\..\lib\x64 flexRelease_x64.lib cuda.lib cudart.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"..\..\..\bin\x64\flexExtRelease_x64.pdb" /SUBSYSTEM:CONSOLE /OPT:REF /OPT:ICF /LTCG /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"..\..\..\lib\x64\flexExtRelease_x64.lib" /MACHINE:X64 /DLL x64\Release\flexExt.obj
+         x64\Release\aabbtree.obj
+         x64\Release\core.obj
+         x64\Release\maths.obj
+         x64\Release\mesh.obj
+         x64\Release\platform.obj
+         x64\Release\sdf.obj
+         x64\Release\voxelize.obj
+         x64\Release\flexExtCloth.obj
+         x64\Release\flexExtRigid.obj
+         x64\Release\flexExtSoft.obj
+            Creating library ..\..\..\lib\x64\flexExtRelease_x64.lib and object ..\..\..\lib\x64\flexExtRelease_x64.exp
+         Generating code
+     1>c:\program files (x86)\microsoft visual studio 12.0\vc\include\xtree(604): warning C4702: unreachable code
+         Finished generating code
+         flexExt.vcxproj -> C:\flex09\extensions\compiler\vc12\..\..\..\bin\x64\flexExtRelease_x64.dll
+     1>Done Building Project "C:\flex09\extensions\compiler\vc12\flexExt.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:12.66

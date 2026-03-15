@@ -1,0 +1,1 @@
+convert smoke.png smoke.tga

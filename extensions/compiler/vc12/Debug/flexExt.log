@@ -1,0 +1,33 @@
+﻿Build started 10/10/2016 15:49:19.
+     1>Project "C:\flex09\extensions\compiler\vc12\flexExt.vcxproj" on node 2 (Build target(s)).
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\CL.exe /c /ZI /nologo /W4 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _USRDLL /D FLEXEXT_EXPORTS /D _WINDLL /D _MBCS /Gm /EHsc /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc120.pdb" /Gd /TP /analyze- /errorReport:prompt ..\..\..\core\aabbtree.cpp ..\..\..\core\maths.cpp ..\..\..\core\mesh.cpp ..\..\..\core\sdf.cpp ..\..\..\core\voxelize.cpp ..\..\flexExtCloth.cpp ..\..\flexExtRigid.cpp ..\..\flexExtSoft.cpp
+         mesh.cpp
+         Generating Code...
+         Compiling...
+         flexExtSoft.cpp
+         flexExtRigid.cpp
+         flexExtCloth.cpp
+         voxelize.cpp
+         sdf.cpp
+         maths.cpp
+         aabbtree.cpp
+         Generating Code...
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\bin\Win32\flexExtDebug_x86.dll" /INCREMENTAL /NOLOGO /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.0\lib\win32" /LIBPATH:..\..\..\lib\Win32 flexDebug_x86.lib cuda.lib cudart.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"..\..\..\bin\Win32\flexExtDebug_x86.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"..\..\..\lib\Win32\flexExtDebug_x86.lib" /MACHINE:X86 /DLL Win32\Debug\flexExt.obj
+         Debug\aabbtree.obj
+         Debug\core.obj
+         Debug\maths.obj
+         Debug\mesh.obj
+         Debug\platform.obj
+         Debug\sdf.obj
+         Debug\voxelize.obj
+         Debug\flexExtCloth.obj
+         Debug\flexExtRigid.obj
+         Debug\flexExtSoft.obj
+         flexExt.vcxproj -> C:\flex09\extensions\compiler\vc12\..\..\..\bin\Win32\flexExtDebug_x86.dll
+     1>Done Building Project "C:\flex09\extensions\compiler\vc12\flexExt.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:03.86

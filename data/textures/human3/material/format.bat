@@ -1,0 +1,1 @@
+mogrify -format tga -resize 50%% *jpg 
